@@ -211,6 +211,7 @@ public class LibrosJAXB {
             }
         };
         
+        
         switch(modo) {
             case "publicado" -> {
                 System.out.println("Se ordena por fecha de publicacion");
