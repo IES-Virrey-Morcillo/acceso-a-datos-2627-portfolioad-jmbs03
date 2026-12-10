@@ -23,12 +23,12 @@ public class UsoConectaEstudiantes {
 //        ce.eliminar("12345Q");
 //        ce.eliminar("12345R");
         
-        //ce.actualizaEdad();
-        
-        
-        ce.preparedStatement("Denis", "Gandrabur");
-        ce.preparedStatement("Denis", "Ignat");
-        ce.preparedStatement("Alejandro", "Morales");
+        ce.actualizaEdad();
+//        
+//        
+//        ce.preparedStatement("Denis", "Gandrabur");
+//        ce.preparedStatement("Denis", "Ignat");
+//        ce.preparedStatement("Alejandro", "Morales");
         ce.desconectar();
     }
     

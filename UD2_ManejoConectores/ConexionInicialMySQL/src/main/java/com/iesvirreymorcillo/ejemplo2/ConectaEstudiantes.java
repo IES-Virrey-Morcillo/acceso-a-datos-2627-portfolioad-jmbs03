@@ -91,7 +91,7 @@ public class ConectaEstudiantes {
             Statement st = con.createStatement();
             //ACTUALIZAMOS		
 //            st.executeUpdate("UPDATE estudiante SET EDAD=20 WHERE estudiante.NIF='3333'");
-            sql = String.format("UPDATE estudiante SET EDAD=%d WHERE estudiante.NIF='%s'", nuevaEdad, nif);
+            sql = String.format("UPDATE estudiante SET EDAD='%d' WHERE estudiante.NIF='%s'", nuevaEdad, nif);
             int n = st.executeUpdate(sql);
 
             if (n == 0) {
